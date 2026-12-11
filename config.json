@@ -1,0 +1,11 @@
+
+{
+    "data_file": "library_sales.csv",
+    "page_title": "Library Sales Dashboard",
+    "page_icon": "📚",
+    "default_chart": "Line Chart",
+    "date_column": "Date",
+    "category_column": "Book_Category",
+    "sales_column": "Revenue",
+    "quantity_column": "Books_Sold"
+}
